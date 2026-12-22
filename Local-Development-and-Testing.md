@@ -1,0 +1,5 @@
+# Local Development and Testing
+
+Review the exact commit, package.json scripts, pnpm lockfile and example environment file before running this project in a disposable local environment. Use an isolated PostgreSQL database, test-only credentials and a supported Node version. Never point development tooling at production. The current Dockerfile still specifies Node 18; its runtime needs review.
+
+The package build script includes migrations, so do not run it against an existing deployment database. The repository has a TypeScript route that requires correction before claiming a valid build. Separate schema migration from routine build validation; verify locked install, TypeScript, application tests, Playwright, and actual CI against the exact commit. [Actions](https://github.com/Silentbot-online/Silentbot-AI/actions). No passing production build is certified here.
