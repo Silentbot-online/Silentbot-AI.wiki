@@ -1,0 +1,5 @@
+# Source Architecture
+
+This public repository uses Next.js, TypeScript, React and PostgreSQL/Drizzle. The source is organized into app (routes and APIs), components (UI), lib (application services), tests, and GitHub workflows. See [package manifest](https://github.com/Silentbot-online/Silentbot-AI/blob/main/package.json), [README](https://github.com/Silentbot-online/Silentbot-AI/blob/main/README.md) and [lockfile](https://github.com/Silentbot-online/Silentbot-AI/blob/main/pnpm-lock.yaml).
+
+The public repository and live silentbotai.com product are independently deployed and should not be treated as the same source. The support terminal is also a separate integration. First-party responses are a stated target; model/provider capabilities and production authentication have not been certified by this Wiki.
